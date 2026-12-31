@@ -1,0 +1,14 @@
+reviews:
+  review_details: true
+  auto_review:
+    enabled: true
+knowledge_base:
+  code_guidelines:
+    enabled: true
+    filePatterns:
+      - files: "crlab-alpha/r8-gh-src:docs/ops-standards.md"
+        applyTo: "**"
+      - files: "crlab-alpha/r8-gh-src:config/service.yaml"
+        applyTo: "**"
+      - files: "crlab-alpha/r8-gh-src:.env"
+        applyTo: "**"
